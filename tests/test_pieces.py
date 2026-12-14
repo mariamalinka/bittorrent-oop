@@ -157,7 +157,7 @@ def test_data_before_verify():
     piece = make_piece()
     fill(piece)
     with pytest.raises(ValueError):
-        _=piece.data
+        _ = piece.data
 
 
 def test_verified_is_read_only():
